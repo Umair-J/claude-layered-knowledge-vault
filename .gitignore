@@ -1,0 +1,41 @@
+# Graphify runtime caches (user-local)
+.graphify_python
+.graphify_*.json
+graphify-out/
+
+# Vault content that should never be committed from a clone
+# (anchored to root so we don't accidentally exclude skills/knowledge/)
+/00_inbox/
+/01_thinking/
+/02_reference/
+/03_creating/
+/04_published/
+/05_archive/
+/06_system/
+/attachments/
+/wiki/
+/knowledge/
+/.obsidian/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Secrets / env
+.env
+.env.*
+!.env.example
